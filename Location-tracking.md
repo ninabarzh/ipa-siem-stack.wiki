@@ -1,5 +1,3 @@
-# Location tracking
-
 GPS-enabled devices can be small and easily hidden, and an abuser can hide a device in handbags, clothing, or car.  
 The GPS in a phone can also be used to track a survivor. The location information through the GPS in a phone is not automatically available to another person, but there are a variety of ways that an abuser could get that information [1][2]. 
 
