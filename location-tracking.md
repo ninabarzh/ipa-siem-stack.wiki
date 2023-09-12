@@ -4,6 +4,7 @@ GPS-enabled devices can be small and easily hidden, and an abuser can hide a dev
 The GPS in a phone can also be used to track a survivor. The location information through the GPS in a phone is not automatically available to another person, but there are a variety of ways that an abuser could get that information [1][2]. 
 
 | Tool | Claims | Platform |
+|----- | ----- |----- |
 | [AirTag](https://www.apple.com/airtag/) | Item trackers | Android and Apple devices |
 | [Tile](https://tile.com/) | Item trackers | Android and Apple devices |
 | [Cerberus](https://www.cerberusapp.com/) | Phone tracker | Android |
