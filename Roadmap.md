@@ -1,11 +1,7 @@
-Here's a structured development plan for the IPA-SIEM Stack, considering both immediate improvements and long-term goals. Given the current state of the repository (as of June 2024), we'll prioritize foundational stability first, then expand features.
 
----
 
-## **IPA-SIEM Stack Development Plan**  
+# **IPA-SIEM Stack Development Plan**  
 *(Prioritised for shelters' immediate needs while maintaining security/privacy standards)*  
-
----
 
 ## **Phase 1: Foundation & Stability (0-3 months)**  
 **Objective:** Create a reliable core system for production use.  
@@ -33,8 +29,6 @@ Here's a structured development plan for the IPA-SIEM Stack, considering both im
      - Stalkerware detection (mSpy, FlexiSPY test cases)  
      - False positive validation  
 
----
-
 ## **Phase 2: Device Support Expansion (3-6 months)**  
 **Objective:** Broaden protection for survivor devices.  
 
@@ -53,8 +47,6 @@ Here's a structured development plan for the IPA-SIEM Stack, considering both im
    - USB device monitoring  
    - Network traffic analysis (detecting C2 servers)  
 
----
-
 ## **Phase 3: Survivor-Centric Features (6-9 months)**  
 **Objective:** Make the system more accessible and trauma-informed.  
 
@@ -69,8 +61,6 @@ Here's a structured development plan for the IPA-SIEM Stack, considering both im
 3. **Shelter Integration**  
    - Multi-tenant support for shared hosting  
    - Staff training simulator (interactive Kibana demo)  
-
----
 
 ## **Phase 4: Scaling & Partnerships (9-12 months+)**  
 **Objective:** Ensure long-term sustainability.  
